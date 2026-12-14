@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Records</title>
+</head>
+
+<body>
+
+    <h2>Employee Records</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Department</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% employeeList.forEach(emp=> { %>
+                <tr>
+                    <td>
+                        <%= emp.id %>
+                    </td>
+                    <td>
+                        <%= emp.name %>
+                    </td>
+                    <td>
+                        <%= emp.role %>
+                    </td>
+                    <td>
+                        <%= emp.department %>
+                    </td>
+                    <td>
+                        <%= emp.salary %>
+                    </td>
+                </tr>
+                <% }) %>
+        </tbody>
+    </table>
+
+</body>
+
+</html>
