@@ -24,7 +24,7 @@ REAL DOM ->
        (iii) -> repursentaion actual HTML element 
 -----------------------------------------------------------------------------------------------------------------------
 VIRTUAL DOM -> 
-       (i) it is lightweight M?Y repersenttation of the actual dom used by React
+       (i) it is lightweight M/Y repersenttation of the actual dom used by React
        (ii) -> update calculated by React
        (iii) -> repursent the intendent UI
 
