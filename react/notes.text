@@ -1,0 +1,62 @@
+Intro duction to React js
+       what is react ->  React js is open source libraryy used to build intrective and dynamic user interfaces specelly for single page application
+       developdd by facebook and manage by meta
+        relesed in 2013 used for fronted development. followed component based architecture, used for virtual dom for efficient for ui update 
+
+************************************************************************************************************************
+
+feature of react ->
+       (i) component bassed architecture -> used for small and independent component
+       (ii) reusability -> used component multiple time
+       (iii) virtual dom -> update the requre part of actual dom 
+       (iv) JSX -> it allow us to write HTML like syntax inside Java Script
+       (v) One way data binding -> data flows from parent component to child component
+       (vi) Declerative UI -> developer descrive words the ui the world look like react manage the update
+
+3. WHAT IS SPA -> it is a web application that load the single HTML document and dynimic update content without reloading the entire page ex-(gmail, facebook , instagram)
+
+*************************************************************************************************************************
+
+REAL DOM VS VIRTUAL DOM
+REAL DOM -> 
+       (i) DOM stans for documnt objrct model it repersent HTML like document like tree structure
+       (ii) -> Direct dom manulation
+       (iii) -> repursentaion actual HTML element 
+-----------------------------------------------------------------------------------------------------------------------
+VIRTUAL DOM -> 
+       (i) it is lightweight M?Y repersenttation of the actual dom used by React
+       (ii) -> update calculated by React
+       (iii) -> repursent the intendent UI
+
+**********************************************************************************************************************
+
+4.What is component ->
+           A component is an independent and reusable part f user interface.
+           for ex - A wbsite can be devide into Header, Navbar, Sidebar & Fotter component
+
+************************************************************************************************************************
+
+5. Tpes of component ->
+        (i) functional component -> it is prefer in modern react application
+        (ii) class base component ->
+
+*********************************************************************************************************************
+
+6 React folder structure -> 
+           (i) node modules -> contan install dependencies, automaticall install when we run NPM install while creatin
+           (ii) public -> contain statics file forEx -         (Icon, logo, image, video & audio etc...)
+           (iii) src -> contains application source code
+           (iv) assets -> contain statics file
+           (v) App.jsx -> main application component         (Parent component)
+           (vi) App.css -> styles of app component
+           (vii) Main.JSX -> Entry point of react file this is not a component like app.jsx, donot modify code inside main .jsx
+           (Viii) Index.css -> global styling Css file,         (Contain univercal selector, font family)
+           (ix) .gitignore -> which folder and file git ignore
+           (x) eslint.config.js -> manage Error 
+           (xi) index.html -> main Html document, we add bootscript link and script tag inside .html file
+           (xii) package.json -> project information and dependencies
+           (xiii) package-lick.json -> record exact dependencies version.
+           (xiv) vite.config.js -> vite configuration
+           (xv) README>MD -> documentation of application
+   
+  ***********************************************************************************************************************
